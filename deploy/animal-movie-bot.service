@@ -1,0 +1,16 @@
+[Unit]
+Description=Animal Movie Bot (nightly motion summary videos)
+After=network-online.target time-sync.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=elliott
+WorkingDirectory=/home/elliott/code/animalMovieBot
+# Use the full path from `which node` (nvm installs are not on systemd's PATH)
+ExecStart=/home/elliott/.nvm/versions/node/v24.21.0/bin/node src/index.js
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

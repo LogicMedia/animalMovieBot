@@ -1,0 +1,19 @@
+{
+  "name": "animal-movie-bot",
+  "version": "1.0.0",
+  "description": "Builds nightly summary videos of motion on a UniFi Protect camera, driven by MQTT motion events.",
+  "type": "module",
+  "main": "src/index.js",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "build-night": "node src/index.js build",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "mqtt": "^5.10.0",
+    "suncalc": "^1.9.0"
+  }
+}
